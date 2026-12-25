@@ -7,7 +7,7 @@ $url = 'https://github.com/NuRichter/venti-cursors/releases/latest/download/Vent
 $folder = Join-Path $env:LOCALAPPDATA 'Cursors\Venti-setup'
 
 New-Item -ItemType Directory -Force $folder | Out-Null
-Write-Host '  Downloading Venti (about 60 MB)...'
+Write-Host '  Downloading Venti (about 63 MB)...'
 Invoke-WebRequest $url -OutFile "$folder\Venti-Windows.zip" -UseBasicParsing
 Expand-Archive "$folder\Venti-Windows.zip" $folder -Force
 Remove-Item "$folder\Venti-Windows.zip"

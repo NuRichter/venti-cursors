@@ -160,7 +160,7 @@ trap 'rm -rf "$work"' EXIT
 if [ -z "$file" ]
 then
     file=$work/Venti-Linux.tar.xz
-    echo "Downloading Venti (about 10 MB)..."
+    echo "Downloading Venti (about 14 MB)..."
     if has curl
     then
         curl -fL --progress-bar "$url" -o "$file"
